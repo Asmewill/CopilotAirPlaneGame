@@ -7,7 +7,7 @@ A brand-new Android airplane shooter game project written in Java.
 - Move the player plane by dragging horizontally.
 - Auto-fire bullets.
 - Falling enemies with collision detection.
-- Hit explosions with visual effects and SoundPool-based sound feedback.
+- Hit explosions with visual effects and MediaPlayer-based sound feedback.
 - Short enemy hit flash and shake feedback.
 - Player crash explosion sequence before the game-over panel appears.
 - Score system and increasing difficulty.
@@ -39,7 +39,8 @@ Open the project in Android Studio and run the `app` module on an emulator or de
 - 7.确保代码结构清晰，注释充分，便于后续维护和扩展。
 ## 项目优化建议2:
 - 8.给敌机加“命中爆炸动画 + 音效
-## 
+## 目优化建议3:
 - 9.更真实的爆炸音效（改成 SoundPool + raw 音频资源）
 - 10.敌机被击中时的短暂闪白/抖动效果
-
+## 目优化建议4:
+- 11.你刚刚修改后，打中敌机，依旧没有音效，我把声音挡位已经调到最大了，依旧没有声音，打开音乐播放器有声音，建议你，换一种实现方式，换其他音频实现，确保可以正常播放.
