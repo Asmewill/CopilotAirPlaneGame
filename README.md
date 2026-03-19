@@ -7,6 +7,9 @@ A brand-new Android airplane shooter game project written in Java.
 - Move the player plane by dragging horizontally.
 - Auto-fire bullets.
 - Falling enemies with collision detection.
+- Hit explosions with visual effects and SoundPool-based sound feedback.
+- Short enemy hit flash and shake feedback.
+- Player crash explosion sequence before the game-over panel appears.
 - Score system and increasing difficulty.
 - Tap to restart after game over.
 
@@ -28,9 +31,15 @@ Open the project in Android Studio and run the `app` module on an emulator or de
 - 1.不要复制或者参考TaiBall，帮我从0开始，重新生成一个打飞机的小游戏，安卓项目.
 - 2.主要语言：java， 生成的项目名称为CopilotAirPlaneGame， 放到E:\AndroidRel\OpenClawSpace文件夹下面，确保项目可以正常构建，运行，开始吧。
 
-## 项目优化建议:
+## 项目优化建议1:
 - 3.优化UI设计，增加游戏背景和飞机、子弹、敌机的图片资源。
 - 4.实现玩家飞机的水平拖动控制，自动发射子弹。
 - 5.设计敌机的下落和碰撞检测机制，增加得分系统和游戏难度递增。
 - 6.添加游戏结束界面，显示最终得分，并提供重新开始游戏的选项。
 - 7.确保代码结构清晰，注释充分，便于后续维护和扩展。
+## 项目优化建议2:
+- 8.给敌机加“命中爆炸动画 + 音效
+## 
+- 9.更真实的爆炸音效（改成 SoundPool + raw 音频资源）
+- 10.敌机被击中时的短暂闪白/抖动效果
+
