@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CopilotAirPlaneGame</string>
+    <string name="score_format">Score: %1$d</string>
+    <string name="level_format">Level: %1$d</string>
+    <string name="game_over_title">Game Over</string>
+    <string name="final_score_format">Final Score: %1$d</string>
+    <string name="restart_label">Restart</string>
+    <string name="restart_hint">Tap restart to play again</string>
+</resources>

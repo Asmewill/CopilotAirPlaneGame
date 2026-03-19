@@ -1,0 +1,41 @@
+# Gradle
+.gradle/
+.gradle-temp/
+.gradle-user-home/
+.gradle-user-home-clean/
+build/
+**/build/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Local SDK config
+local.properties
+
+# Logs and temp files
+*.log
+*.exit
+hs_err_pid*
+replay_pid*
+
+# Tooling cache
+.tools/
+
+# Repository reset backups
+.git.backup-*/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# APK / bundle outputs
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Native / generated outputs
+.externalNativeBuild/
+.cxx/
+captures/
